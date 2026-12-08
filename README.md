@@ -4,6 +4,8 @@ A reproducible SmolVLA + LIBERO project for studying how demonstration data affe
 
 This repository contains real dataset preparation, fine-tuning, simulator evaluation, rollout videos, and result reporting. Training uses LeRobot 0.4.4, pinned to an inspected integration rather than the moving main branch. The lightweight data tools run on Windows; simulation and training run on Linux.
 
+**Current plan:** [finish the study by 13 Dec](docs/plan.md).
+
 **Verified on Artemis:** nine tests passed, five training steps completed, and a saved checkpoint ran one simulated episode with video. The smoke policy scored 0/1; the full study is ready to launch. See [validation and evidence](docs/validation.md).
 
 ## Start on this laptop
@@ -49,7 +51,7 @@ sbatch scripts/slurm-evaluate.sbatch
 python -m vla_lab report
 ```
 
-The training array runs 10/25/all one at a time to limit resource use. Each run saves every 1,000 steps and at completion. Resubmitting the same array resumes any saved checkpoint. If a job failed before its first checkpoint, use a new output directory after inspecting its log. Evaluation refuses to overwrite existing results.
+The training array runs 10/25/all in parallel (three A40s, 36 h limit each). Each run saves every 1,000 steps and at completion. Resubmitting the same array resumes any saved checkpoint. If a job failed before its first checkpoint, use a new output directory after inspecting its log. Evaluation refuses to overwrite existing results.
 
 For another training seed:
 

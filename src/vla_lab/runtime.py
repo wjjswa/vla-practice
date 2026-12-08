@@ -289,7 +289,9 @@ def train(
     return record
 
 
-def evaluate(config, checkpoint, output, seed=1000, episodes=None, task_ids=None):
+def evaluate(
+    config, checkpoint, output, seed=1000, episodes=None, task_ids=None, n_action_steps=None
+):
     torch = require_runtime()
     configure_libero(assets_snapshot(config))
     from lerobot.configs.default import EvalConfig
@@ -313,6 +315,11 @@ def evaluate(config, checkpoint, output, seed=1000, episodes=None, task_ids=None
     policy.device = "cuda"
     policy.load_vlm_weights = False
     policy.vlm_model_name = backbone_snapshot(config)
+    if n_action_steps is not None:
+        # Evaluation-time change only: execute fewer/more actions from each predicted chunk.
+        if not 1 <= n_action_steps <= policy.chunk_size:
+            raise ValueError(f"--n-action-steps must be between 1 and {policy.chunk_size}.")
+        policy.n_action_steps = n_action_steps
     if policy.input_features["observation.state"].shape != (8,) or policy.output_features[
         "action"
     ].shape != (7,):

@@ -7,7 +7,7 @@
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=32G
 #SBATCH --time=04:00:00
-#SBATCH --array=0-8%1
+#SBATCH --array=0-8
 #SBATCH --output=logs/eval-%A_%a.log
 set -euo pipefail
 cd "${SLURM_SUBMIT_DIR:?Submit from the repository root}"

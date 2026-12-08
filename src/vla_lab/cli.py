@@ -80,6 +80,11 @@ def main():
     p.add_argument("--seed", type=int, default=1000)
     p.add_argument("--episodes", type=int)
     p.add_argument("--task-ids", type=int, nargs="+")
+    p.add_argument(
+        "--n-action-steps",
+        type=int,
+        help="Actions executed per predicted chunk (default: value saved in the checkpoint)",
+    )
     p = sub.add_parser("report", help="Collect real evaluation records into CSV/Markdown tables")
     p.add_argument("--root", default="outputs/eval")
     p.add_argument("--output", default="outputs/report")
@@ -138,6 +143,7 @@ def main():
                 args.seed,
                 args.episodes,
                 args.task_ids,
+                args.n_action_steps,
             )
         elif args.command == "report":
             from vla_lab.report import build_report
