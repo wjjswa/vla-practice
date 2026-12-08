@@ -1,0 +1,16 @@
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.cache/
+data/*
+!data/manifests/
+outputs/
+logs/
+models/
+.env
+*.key
+*.pem

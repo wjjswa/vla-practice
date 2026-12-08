@@ -1,0 +1,602 @@
+{
+  "schema_version": 1,
+  "dataset": {
+    "repo_id": "lerobot/libero",
+    "revision": "a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4"
+  },
+  "suite": "libero_spatial",
+  "split_seed": 2026,
+  "demo_count": "10",
+  "train": [
+    1263,
+    1273,
+    1279,
+    1280,
+    1283,
+    1297,
+    1298,
+    1307,
+    1308,
+    1310,
+    1311,
+    1318,
+    1320,
+    1329,
+    1331,
+    1333,
+    1337,
+    1343,
+    1345,
+    1346,
+    1351,
+    1354,
+    1360,
+    1366,
+    1369,
+    1370,
+    1371,
+    1372,
+    1380,
+    1381,
+    1400,
+    1404,
+    1405,
+    1406,
+    1409,
+    1420,
+    1424,
+    1427,
+    1433,
+    1436,
+    1439,
+    1440,
+    1447,
+    1448,
+    1449,
+    1451,
+    1456,
+    1461,
+    1463,
+    1465,
+    1470,
+    1474,
+    1483,
+    1484,
+    1485,
+    1488,
+    1493,
+    1498,
+    1501,
+    1511,
+    1512,
+    1521,
+    1530,
+    1535,
+    1536,
+    1539,
+    1543,
+    1562,
+    1563,
+    1564,
+    1567,
+    1568,
+    1570,
+    1572,
+    1579,
+    1580,
+    1584,
+    1587,
+    1589,
+    1590,
+    1592,
+    1598,
+    1600,
+    1603,
+    1606,
+    1608,
+    1616,
+    1619,
+    1620,
+    1633,
+    1652,
+    1660,
+    1664,
+    1667,
+    1675,
+    1679,
+    1685,
+    1689,
+    1690,
+    1691
+  ],
+  "holdout": [
+    1262,
+    1277,
+    1278,
+    1288,
+    1312,
+    1315,
+    1316,
+    1330,
+    1341,
+    1347,
+    1348,
+    1357,
+    1362,
+    1375,
+    1386,
+    1389,
+    1395,
+    1412,
+    1416,
+    1425,
+    1430,
+    1434,
+    1454,
+    1459,
+    1472,
+    1481,
+    1514,
+    1516,
+    1520,
+    1532,
+    1538,
+    1545,
+    1546,
+    1555,
+    1569,
+    1571,
+    1582,
+    1588,
+    1596,
+    1607,
+    1621,
+    1623,
+    1626,
+    1644,
+    1649,
+    1651,
+    1657,
+    1662,
+    1666,
+    1680
+  ],
+  "per_task": [
+    {
+      "task_id": 0,
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "available": 45,
+      "train": [
+        1273,
+        1449,
+        1493,
+        1563,
+        1567,
+        1568,
+        1579,
+        1589,
+        1660,
+        1679
+      ],
+      "holdout": [
+        1330,
+        1347,
+        1395,
+        1425,
+        1532
+      ]
+    },
+    {
+      "task_id": 1,
+      "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+      "available": 45,
+      "train": [
+        1297,
+        1318,
+        1331,
+        1370,
+        1406,
+        1427,
+        1436,
+        1501,
+        1587,
+        1664
+      ],
+      "holdout": [
+        1375,
+        1555,
+        1588,
+        1596,
+        1649
+      ]
+    },
+    {
+      "task_id": 2,
+      "instruction": "pick up the black bowl from table center and place it on the plate",
+      "available": 46,
+      "train": [
+        1283,
+        1310,
+        1320,
+        1345,
+        1354,
+        1380,
+        1440,
+        1483,
+        1603,
+        1652
+      ],
+      "holdout": [
+        1315,
+        1316,
+        1514,
+        1545,
+        1657
+      ]
+    },
+    {
+      "task_id": 3,
+      "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+      "available": 43,
+      "train": [
+        1279,
+        1366,
+        1405,
+        1463,
+        1535,
+        1570,
+        1580,
+        1592,
+        1600,
+        1608
+      ],
+      "holdout": [
+        1278,
+        1357,
+        1386,
+        1569,
+        1662
+      ]
+    },
+    {
+      "task_id": 4,
+      "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "available": 42,
+      "train": [
+        1263,
+        1298,
+        1360,
+        1420,
+        1461,
+        1470,
+        1474,
+        1543,
+        1619,
+        1620
+      ],
+      "holdout": [
+        1262,
+        1430,
+        1434,
+        1582,
+        1651
+      ]
+    },
+    {
+      "task_id": 5,
+      "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+      "available": 39,
+      "train": [
+        1343,
+        1404,
+        1433,
+        1465,
+        1498,
+        1521,
+        1562,
+        1598,
+        1685,
+        1689
+      ],
+      "holdout": [
+        1288,
+        1341,
+        1481,
+        1626,
+        1680
+      ]
+    },
+    {
+      "task_id": 6,
+      "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+      "available": 46,
+      "train": [
+        1329,
+        1333,
+        1337,
+        1371,
+        1448,
+        1456,
+        1485,
+        1539,
+        1564,
+        1606
+      ],
+      "holdout": [
+        1277,
+        1416,
+        1472,
+        1607,
+        1666
+      ]
+    },
+    {
+      "task_id": 7,
+      "instruction": "pick up the black bowl on the stove and place it on the plate",
+      "available": 35,
+      "train": [
+        1308,
+        1311,
+        1369,
+        1381,
+        1424,
+        1590,
+        1616,
+        1667,
+        1675,
+        1691
+      ],
+      "holdout": [
+        1362,
+        1389,
+        1516,
+        1538,
+        1571
+      ]
+    },
+    {
+      "task_id": 8,
+      "instruction": "pick up the black bowl next to the plate and place it on the plate",
+      "available": 47,
+      "train": [
+        1280,
+        1307,
+        1346,
+        1372,
+        1409,
+        1451,
+        1488,
+        1536,
+        1572,
+        1584
+      ],
+      "holdout": [
+        1348,
+        1459,
+        1546,
+        1621,
+        1623
+      ]
+    },
+    {
+      "task_id": 9,
+      "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "available": 44,
+      "train": [
+        1351,
+        1400,
+        1439,
+        1447,
+        1484,
+        1511,
+        1512,
+        1530,
+        1633,
+        1690
+      ],
+      "holdout": [
+        1312,
+        1412,
+        1454,
+        1520,
+        1644
+      ]
+    }
+  ],
+  "stats": {
+    "observation.state": {
+      "min": [
+        -0.3095473051071167,
+        -0.2830420136451721,
+        0.9095752239227295,
+        2.594067335128784,
+        -1.730749487876892,
+        -0.6243409514427185,
+        0.0002852302568498999,
+        -0.041536275297403336
+      ],
+      "max": [
+        0.1759040206670761,
+        0.3889544904232025,
+        1.3290715217590332,
+        3.379641532897949,
+        1.0553151369094849,
+        1.0429412126541138,
+        0.04080222174525261,
+        0.00018046145851258188
+      ],
+      "mean": [
+        -0.026441562235718162,
+        0.10552424254907301,
+        1.057501652878545,
+        3.061706117569508,
+        -0.10631471931757451,
+        0.08869168852956291,
+        0.019515093653316346,
+        -0.019757392713592583
+      ],
+      "std": [
+        0.11163134384595878,
+        0.138303483534641,
+        0.10327851708550852,
+        0.10820570054308225,
+        0.4150555944851379,
+        0.2286268815644535,
+        0.01725393894097684,
+        0.017145217857270068
+      ],
+      "count": [
+        12422
+      ]
+    },
+    "action": {
+      "min": [
+        -0.9375,
+        -0.9133928418159485,
+        -0.9375,
+        -0.15964286029338837,
+        -0.3675000071525574,
+        -0.3075000047683716,
+        -1.0
+      ],
+      "max": [
+        0.9375,
+        0.9375,
+        0.9375,
+        0.1971428543329239,
+        0.3182142972946167,
+        0.375,
+        1.0
+      ],
+      "mean": [
+        0.1511650556761082,
+        0.13635636344589153,
+        -0.15491315799474692,
+        -0.005370684504278653,
+        -0.011374807359002658,
+        -0.020189295526167474,
+        0.10417002093060698
+      ],
+      "std": [
+        0.40178239127299836,
+        0.3495687759200123,
+        0.5003783948317407,
+        0.036670363098861646,
+        0.07287047589555383,
+        0.056596031905020786,
+        0.9945595038706156
+      ],
+      "count": [
+        12422
+      ]
+    }
+  },
+  "normalization": "training episodes only; population mean/std",
+  "features": {
+    "observation.images.image": {
+      "dtype": "video",
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "names": [
+        "height",
+        "width",
+        "channel"
+      ],
+      "fps": 10.0,
+      "info": {
+        "video.height": 256,
+        "video.width": 256,
+        "video.codec": "av1",
+        "video.pix_fmt": "yuv420p",
+        "video.is_depth_map": false,
+        "video.fps": 10,
+        "video.channels": 3,
+        "has_audio": false
+      }
+    },
+    "observation.images.image2": {
+      "dtype": "video",
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "names": [
+        "height",
+        "width",
+        "channel"
+      ],
+      "fps": 10.0,
+      "info": {
+        "video.height": 256,
+        "video.width": 256,
+        "video.codec": "av1",
+        "video.pix_fmt": "yuv420p",
+        "video.is_depth_map": false,
+        "video.fps": 10,
+        "video.channels": 3,
+        "has_audio": false
+      }
+    },
+    "observation.state": {
+      "dtype": "float32",
+      "shape": [
+        8
+      ],
+      "names": [
+        "state"
+      ],
+      "fps": 10.0
+    },
+    "action": {
+      "dtype": "float32",
+      "shape": [
+        7
+      ],
+      "names": [
+        "actions"
+      ],
+      "fps": 10.0
+    },
+    "timestamp": {
+      "dtype": "float32",
+      "shape": [
+        1
+      ],
+      "names": null
+    },
+    "frame_index": {
+      "dtype": "int64",
+      "shape": [
+        1
+      ],
+      "names": null
+    },
+    "episode_index": {
+      "dtype": "int64",
+      "shape": [
+        1
+      ],
+      "names": null
+    },
+    "index": {
+      "dtype": "int64",
+      "shape": [
+        1
+      ],
+      "names": null
+    },
+    "task_index": {
+      "dtype": "int64",
+      "shape": [
+        1
+      ],
+      "names": null
+    }
+  },
+  "fps": 10.0,
+  "sha256": "03946e80caa7a8d6e3ba5e56679afd7b051bcd25c664954f37377ff33c9b20a7"
+}

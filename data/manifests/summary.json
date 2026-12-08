@@ -1,0 +1,172 @@
+{
+  "dataset": {
+    "repo_id": "lerobot/libero",
+    "revision": "a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4"
+  },
+  "suite": "libero_spatial",
+  "total_episodes": 1693,
+  "total_frames": 273465,
+  "fps": 10.0,
+  "features": {
+    "observation.images.image": {
+      "dtype": "video",
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "names": [
+        "height",
+        "width",
+        "channel"
+      ],
+      "fps": 10.0,
+      "info": {
+        "video.height": 256,
+        "video.width": 256,
+        "video.codec": "av1",
+        "video.pix_fmt": "yuv420p",
+        "video.is_depth_map": false,
+        "video.fps": 10,
+        "video.channels": 3,
+        "has_audio": false
+      }
+    },
+    "observation.images.image2": {
+      "dtype": "video",
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "names": [
+        "height",
+        "width",
+        "channel"
+      ],
+      "fps": 10.0,
+      "info": {
+        "video.height": 256,
+        "video.width": 256,
+        "video.codec": "av1",
+        "video.pix_fmt": "yuv420p",
+        "video.is_depth_map": false,
+        "video.fps": 10,
+        "video.channels": 3,
+        "has_audio": false
+      }
+    },
+    "observation.state": {
+      "dtype": "float32",
+      "shape": [
+        8
+      ],
+      "names": [
+        "state"
+      ],
+      "fps": 10.0
+    },
+    "action": {
+      "dtype": "float32",
+      "shape": [
+        7
+      ],
+      "names": [
+        "actions"
+      ],
+      "fps": 10.0
+    },
+    "timestamp": {
+      "dtype": "float32",
+      "shape": [
+        1
+      ],
+      "names": null
+    },
+    "frame_index": {
+      "dtype": "int64",
+      "shape": [
+        1
+      ],
+      "names": null
+    },
+    "episode_index": {
+      "dtype": "int64",
+      "shape": [
+        1
+      ],
+      "names": null
+    },
+    "index": {
+      "dtype": "int64",
+      "shape": [
+        1
+      ],
+      "names": null
+    },
+    "task_index": {
+      "dtype": "int64",
+      "shape": [
+        1
+      ],
+      "names": null
+    }
+  },
+  "experiments": {
+    "10": {
+      "train_episodes": 100,
+      "holdout_episodes": 50,
+      "training_frames": 12422,
+      "sha256": "03946e80caa7a8d6e3ba5e56679afd7b051bcd25c664954f37377ff33c9b20a7",
+      "per_task_counts": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    "25": {
+      "train_episodes": 250,
+      "holdout_episodes": 50,
+      "training_frames": 30593,
+      "sha256": "dc199cda76aee3005aa220de10a7b83181226d100d66efeaa1aa4461f8c50c63",
+      "per_task_counts": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ]
+    },
+    "all": {
+      "train_episodes": 382,
+      "holdout_episodes": 50,
+      "training_frames": 46662,
+      "sha256": "c4cbab1e738b51bf669e77282192669d1abea78dea0f5e26bf26b730f5ce43c2",
+      "per_task_counts": [
+        40,
+        40,
+        41,
+        38,
+        37,
+        34,
+        41,
+        30,
+        42,
+        39
+      ]
+    }
+  },
+  "config_sha256": "1b6f06b6b8c03c783b3b6775ffc5d321ebafd17ffc6fa420c4fde7dc5225fe10"
+}

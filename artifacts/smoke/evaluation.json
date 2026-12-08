@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "checkpoint": "/mnt/lustre/users/engdes/jw840/vla-data-lab/outputs/smoke/11715882/train/checkpoints/000005/pretrained_model",
+  "seed": 1000,
+  "suite": "libero_spatial",
+  "task_ids": [
+    0
+  ],
+  "episodes_per_task": 1,
+  "batch_size": 1,
+  "init_states": true,
+  "control_mode": "relative",
+  "resolution": [
+    256,
+    256
+  ],
+  "n_action_steps": 10,
+  "environment": {
+    "python": "3.11.13",
+    "source_sha256": "5e9a0070b6b7e2ccd0e41822c5775acdd2fe5b15cd4912aa3a3bd61e49558139",
+    "packages": {
+      "lerobot": "0.4.4",
+      "torch": "2.7.1",
+      "torchvision": "0.22.1",
+      "transformers": "4.57.1",
+      "hf-libero": "0.1.3",
+      "mujoco": "3.3.2",
+      "robosuite": "1.4.0",
+      "numpy": "2.2.6"
+    },
+    "gpu": "NVIDIA A40",
+    "cuda": "12.6",
+    "slurm_job_id": "11715882"
+  },
+  "study_sha256": "1b6f06b6b8c03c783b3b6775ffc5d321ebafd17ffc6fa420c4fde7dc5225fe10"
+}

@@ -1,0 +1,46 @@
+{
+  "status": "completed",
+  "study_sha256": "1b6f06b6b8c03c783b3b6775ffc5d321ebafd17ffc6fa420c4fde7dc5225fe10",
+  "manifest_sha256": "03946e80caa7a8d6e3ba5e56679afd7b051bcd25c664954f37377ff33c9b20a7",
+  "demo_count": "10",
+  "model": {
+    "repo_id": "lerobot/smolvla_base",
+    "revision": "5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6"
+  },
+  "backbone": {
+    "repo_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+    "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad"
+  },
+  "dataset": {
+    "repo_id": "lerobot/libero",
+    "revision": "a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4"
+  },
+  "seed": 42,
+  "steps": 5,
+  "batch_size": 2,
+  "resume": false,
+  "checkpoint_selection": "final fixed-step checkpoint; no test-success selection",
+  "environment": {
+    "python": "3.11.13",
+    "source_sha256": "5e9a0070b6b7e2ccd0e41822c5775acdd2fe5b15cd4912aa3a3bd61e49558139",
+    "packages": {
+      "lerobot": "0.4.4",
+      "torch": "2.7.1",
+      "torchvision": "0.22.1",
+      "transformers": "4.57.1",
+      "hf-libero": "0.1.3",
+      "mujoco": "3.3.2",
+      "robosuite": "1.4.0",
+      "numpy": "2.2.6"
+    },
+    "gpu": "NVIDIA A40",
+    "cuda": "12.6",
+    "slurm_job_id": "11715882"
+  },
+  "mixed_precision": "bf16",
+  "total_parameters": 450046176,
+  "trainable_parameters": 99880992,
+  "wall_seconds": 26.871788474265486,
+  "peak_cuda_allocated_bytes": 2090818048,
+  "peak_cuda_reserved_bytes": 2248146944
+}

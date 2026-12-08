@@ -1,0 +1,44 @@
+{
+  "per_task": [
+    {
+      "task_group": "libero_spatial",
+      "task_id": 0,
+      "metrics": {
+        "sum_rewards": [
+          0.0
+        ],
+        "max_rewards": [
+          0.0
+        ],
+        "successes": [
+          false
+        ],
+        "video_paths": [
+          "/mnt/lustre/users/engdes/jw840/vla-data-lab/outputs/smoke/11715882/eval/videos/libero_spatial_0/eval_episode_0.mp4"
+        ]
+      }
+    }
+  ],
+  "per_group": {
+    "libero_spatial": {
+      "avg_sum_reward": 0.0,
+      "avg_max_reward": 0.0,
+      "pc_success": 0.0,
+      "n_episodes": 1,
+      "video_paths": [
+        "/mnt/lustre/users/engdes/jw840/vla-data-lab/outputs/smoke/11715882/eval/videos/libero_spatial_0/eval_episode_0.mp4"
+      ]
+    }
+  },
+  "overall": {
+    "avg_sum_reward": 0.0,
+    "avg_max_reward": 0.0,
+    "pc_success": 0.0,
+    "n_episodes": 1,
+    "eval_s": 19.493776321411133,
+    "eval_ep_s": 19.493778228759766,
+    "video_paths": [
+      "/mnt/lustre/users/engdes/jw840/vla-data-lab/outputs/smoke/11715882/eval/videos/libero_spatial_0/eval_episode_0.mp4"
+    ]
+  }
+}
