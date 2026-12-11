@@ -51,7 +51,7 @@ sbatch scripts/slurm-evaluate.sbatch
 python -m vla_lab report
 ```
 
-The training array runs 10/25/all in parallel (three A40s, 36 h limit each). Each run saves every 1,000 steps and at completion. Resubmitting the same array resumes any saved checkpoint. If a job failed before its first checkpoint, use a new output directory after inspecting its log. Evaluation refuses to overwrite existing results.
+The training array runs 10/25/all in parallel (three A40s, 36 h limit each). Each run saves every 5,000 steps and at completion (about 2–3 GB per checkpoint). Resubmitting the same array resumes any saved checkpoint. If a job failed before its first checkpoint, use a new output directory after inspecting its log. Evaluation refuses to overwrite existing results.
 
 For another training seed:
 

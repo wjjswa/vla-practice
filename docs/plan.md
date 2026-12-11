@@ -26,7 +26,7 @@ All commands run on Artemis from `/mnt/lustre/users/engdes/jw840/vla-data-lab` a
   then `--array=1` later.
 - **After step 3:** if success is ~0%, stop and watch `outputs/eval-early/.../videos` before spending more GPU time.
   Check gripper open/close sign, camera order (external vs wrist), and whether the arm moves toward the bowl at all.
-- **If training is not finished by Thursday:** evaluate the latest saved checkpoint (saved every 1,000 steps)
+- **If training is not finished by Thursday:** evaluate the latest saved checkpoint (saved every 5,000 steps)
   and report the step count honestly.
 - **If evaluation is slow:** run one evaluation seed per arm (`sbatch --array=0,3,6 scripts/slurm-evaluate.sbatch`).
 

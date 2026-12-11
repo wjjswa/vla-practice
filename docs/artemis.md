@@ -31,7 +31,7 @@ tail -f logs/smoke-JOBID.log
 sacct -j JOBID --format=JobID,State,Elapsed,MaxRSS,ExitCode
 ```
 
-The submitted scripts specify `gpu:A40:1`, one node, one task, and a bounded wall time. Set the account flag on `sbatch` if Artemis requires an account on a different project. The first smoke request is 30 minutes; full training requests 12 hours per array task and saves every 1,000 steps.
+The submitted scripts specify `gpu:A40:1`, one node, one task, and a bounded wall time. Set the account flag on `sbatch` if Artemis requires an account on a different project. The first smoke request is 30 minutes; full training requests 12 hours per array task and saves every 5,000 steps.
 
 Lustre is working storage, not a substitute for a backup. Keep your final checkpoint, manifests, software freeze, results and selected videos with the portfolio archive according to your institution's storage policy.
 
